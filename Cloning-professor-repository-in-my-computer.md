@@ -1,5 +1,5 @@
 # Clonando el repositorio de mi profesor paso a paso con capturas de pantalla.
-* 1er Paso: Tener instalado Git, crear una carpeta donde deseemos tener el repositorio, clic derecho y clickear git bash here
+* 1er Paso: Tener instalado Git, crear una carpeta donde deseemos tener el repositorio, clic derecho y clickear "git bash here"
 ![image](https://user-images.githubusercontent.com/101530380/197269664-971b4704-4af5-49a3-8d31-51cfa7223ff6.png)
 
 * 2do Paso: Ir al repositorio de nuestro profesor y seleccionar "code" y apretar en el icono de los dos rectangulos.
