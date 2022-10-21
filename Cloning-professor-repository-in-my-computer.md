@@ -6,8 +6,7 @@
 * 2do Paso: Ir al repositorio de nuestro profesor y seleccionar "code" y apretar en el icono de los dos rectangulos.
 ![image](https://user-images.githubusercontent.com/101530380/197271212-8b0a829a-11be-4762-8b36-36e9fddb3ee2.png)
 
-* 3er Paso:En la consola que hicimos en el 1er paso escribiremos el comando "git clone" <enlace copiado>
-
+* 3er Paso: En la consola que hicimos en el 1er paso escribiremos el comando "git clone" <enlace copiado>
 ![image](https://user-images.githubusercontent.com/101530380/197270553-194d45c7-23e9-4d5e-954c-da2a693df78e.png)
 
 * 4to Paso: Apretar enter y ya estaria clonando.
